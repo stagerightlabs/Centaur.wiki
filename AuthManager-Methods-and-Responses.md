@@ -1,6 +1,6 @@
 Below is an API reference for the Centaur ```AuthManager``` class.  Many of these methods are wrappers for their corresponding [Sentinel](https://github.com/cartalyst/sentinel/blob/2.0/src/Sentinel.php) counterparts. To see examples of ```authManager``` usage you can take a look at the [example controllers](https://github.com/SRLabs/Centaur/tree/master/src/Controllers) in this package.  
 
-Each method returns an instance of the [```Centaur\Replies\Reply```](https://github.com/SRLabs/Centaur/blob/master/src/Replies/Reply.php) class, which is essentially just a data transfer object with some convenient helper methods.  There are three different types of Reply object: ```SuccessReply```, ```FailureReply``` and ```ExceptionReply```.
+Each method returns an instance of the [```Centaur\Replies\Reply```](https://github.com/SRLabs/Centaur/wiki/Reply-Class-Reference) class, which is essentially just a data transfer object with some convenient helper methods.  There are three different types of Reply object: ```SuccessReply```, ```FailureReply``` and ```ExceptionReply```.
 
 ## authenticate()
 public function authenticate(__$credentials__, __$remember__ = false, __$login__ = true)
