@@ -49,7 +49,7 @@ _Returns: string_
 Convert the object to a json string. 
 
 ### $reply->dispatch($url)
-_Returns: Illuminate\Http\RedirectResponse_
+_Returns: Illuminate\Http\RedirectResponse|Illuminate\Http\JsonResponse_
 
 A helper method for determining how a controller should respond to the ```authManager``` results.  It will automatically return json for ajax request, or redirects for http requests.   Successful or failed replies will redirect to the specified ```$url```, whereas a reply that caught an exception will redirect to the previous url (unless you manually specify a different redirect location.)
 
