@@ -1,3 +1,7 @@
-Welcome to the Centaur wiki!
+This package is intended to provide auth scaffolding that will get you up and running with ```cartalyst/sentinel``` very quickly.  Check the readme for installation instructions. 
 
-[Read more about the ```AuthManager``` class reference here](https://github.com/SRLabs/Centaur/wiki/AuthManager-Methods-and-Responses). 
+### Additional Resources
+
+- [Sentinel 2.0 Manual](https://cartalyst.com/manual/sentinel/2.0)
+- [```AuthManager``` class reference](https://github.com/SRLabs/Centaur/wiki/AuthManager-Methods-and-Responses). 
+
